@@ -11,7 +11,7 @@ from phonekit.ui import LP, panel
 
 # The home icon (our own drawing, tools/make_icon.py); glyph: until it loads.
 ICON = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'icon.png')
-app = App(name='FruitScape', slug='fruitscape', glyph='APP_ICON_AI_ASSISTANT_SMALL', icon=ICON, version='0.1.1', author='rigid94',
+app = App(name='FruitScape', slug='fruitscape', glyph='APP_ICON_AI_ASSISTANT_SMALL', icon=ICON, version='0.1.2', author='rigid94',
           description='Old School RuneScape on the phone: your RuneLite window, streamed from your PC',
           depiction='FruitScape shows the RuneLite window of your own PC on the phone and sends the pointer, clicks and a few keys back.\n'
                     'RuneLite itself stays on the PC: run FruitScape Host there (it comes with the app, see its GitHub page) and pair '

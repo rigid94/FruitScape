@@ -78,7 +78,7 @@ Host options: `--pair` (take a new console), `--view-only` (picture only, no inp
 
 ## Build
 
-`.\build.ps1 release` on Windows (Docker Desktop running) or `make release` on Linux, with FruitBasket v0.3.3 cloned
+`.\build.ps1 release` on Windows (Docker Desktop running) or `make release` on Linux, with FruitBasket v0.3.4 cloned
 next to this folder or `FRUITBASKET` set to it. `make test` runs the app against the host's stand-in window on the PC,
 no console needed. `tests/fit_check.py` checks the phone layout on Windows, and `tests/win_check.py` tries the real Windows host against a test window (`tests/win_target.py`).
 
